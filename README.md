@@ -1,8 +1,11 @@
 # IVRecomp
 
 A static recompilation of the Xbox 360 version of **Grand Theft Auto IV** (2008) to native PC (Windows x64), developed from scratch in C++20 as a **SACE Stage 2 Digital Technologies** major project.
-
+>[!IMPORTANT]
 > **Legal Notice:** This repository contains **zero** copyrighted Rockstar Games assets, executables, scripts, or audio files. Users must provide their own legally obtained copy of *Grand Theft Auto IV* (Xbox 360) to extract and recompile the game binaries locally.
+
+>[!NOTE]
+>This project uses the Australian copy of *Grand Theft Auto IV*, PE Module name: default_aus.exe
 
 ---
 

@@ -1,2 +1,9 @@
 build/
 cmake-build-*/
+
+
+# Stop game files from being pushed
+*.xex
+*.rpf
+*.iso
+*.xcp
