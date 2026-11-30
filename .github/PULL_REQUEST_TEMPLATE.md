@@ -23,4 +23,6 @@
 - **AI Assistance Used:** <!-- e.g., None / Generated initial IDAPython jump-table script / Triaged MSVC template linker error -->
 - **Manual Verification:** <!-- e.g., Cross-checked jump-table targets in Ghidra disassembly and verified with Catch2 register assertions -->
 
+Solves Issue: #
+
 <!-- Used Gemini Hydrogen 4 to generate this Pull Request Template for me -->
