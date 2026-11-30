@@ -1,0 +1,3 @@
+add_library(ivrecomp_runtime_kernel INTERFACE)
+target_link_libraries(ivrecomp_runtime_kernel INTERFACE ivrecomp_common)
+ivrecomp_enable_strict_warnings(ivrecomp_runtime_kernel)
