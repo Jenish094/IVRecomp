@@ -1,5 +1,11 @@
-add_library(ivrecomp_lifter INTERFACE)
-target_link_libraries(ivrecomp_lifter INTERFACE ivrecomp_common)
+add_library(ivrecomp_lifter STATIC
+    src/ppc_lifter.cpp
+    src/xex2.cpp
+)
+target_include_directories(ivrecomp_lifter PUBLIC
+    "${CMAKE_CURRENT_SOURCE_DIR}/include"
+)
+target_link_libraries(ivrecomp_lifter PUBLIC ivrecomp_common)
 ivrecomp_enable_strict_warnings(ivrecomp_lifter)
 
 file(GLOB lifted_sources CONFIGURE_DEPENDS
